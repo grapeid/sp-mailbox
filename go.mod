@@ -4,12 +4,14 @@ go 1.25.0
 
 require (
 	github.com/LF-Decentralized-Trust-labs/identity-bot/identity-agent-core/relayproto v0.0.0-20261022154728-134689791b1a
-	github.com/grapeid/keri-go v0.1.5
+	github.com/grapeid/keri-go v0.5.1-0.20261225160757-2374f66c84dd
 	github.com/grapeid/sp-common v0.0.0-20261031044116-ebcd35babcc8
 	modernc.org/sqlite v1.46.1
 )
 
 require (
+	filippo.io/edwards25519 v1.2.0 // indirect
+	github.com/cloudflare/circl v1.6.3 // indirect
 	github.com/dustin/go-humanize v1.0.1 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/gorilla/websocket v1.5.3 // indirect
